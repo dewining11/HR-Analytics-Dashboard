@@ -10,9 +10,7 @@ The dataset is used to analyze employee demographics, workforce distribution, jo
 
 Dataset Name: HR Analytics Dataset
 
-Source: [Insert Dataset Source]
-
-Dataset File: [Insert Dataset Filename]
+Dataset File: [Dataset/HR Data.xlsx]
 
 ## Dataset Scope
 
