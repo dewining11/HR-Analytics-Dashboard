@@ -1,39 +1,67 @@
-
-## Dashboard Preview
 # HR Analytics Dashboard
+
+An HR analytics project developed using Tableau to analyze employee demographics, workforce distribution, job satisfaction, and employee attrition.
 
 ## Project Overview
 
-This HR Analytics Dashboard was developed to analyze employee attrition patterns and workforce demographics. The dashboard helps HR teams monitor employee retention, identify high-risk groups based on age, gender, department, education background, and job satisfaction, and support data-driven workforce management decisions.
+This project aims to explore workforce data and identify patterns related to employee attrition.
 
-## Tools Used
+The dashboard provides insights into employee characteristics, departmental distribution, job satisfaction, and factors associated with employee turnover.
 
+## Project Objectives
+
+- Analyze overall workforce composition.
+- Identify employee attrition patterns.
+- Examine attrition across departments and gender.
+- Analyze employee distribution by age group.
+- Explore job satisfaction across job roles.
+- Examine attrition based on education fields.
+
+## Key Performance Indicators
+
+- Employee Count
+- Attrition Count
+- Attrition Rate
+- Active Employees
+- Average Age
+
+## Dashboard Components
+
+The dashboard includes:
+
+- Employee Overview
+- Department-wise Attrition
+- Employee Distribution by Age Group
+- Job Satisfaction by Job Role
+- Education Field-wise Attrition
+- Attrition by Gender and Age Group
+
+## Tools & Technologies
+
+- Microsoft Excel
 - Tableau
-- Excel
+- GitHub
 
-## Dashboard Preview
+## Project Workflow
 
-![Dashboard](dashboard.pdf)
+1. Data collection.
+2. Data understanding and exploration.
+3. Data cleaning and preparation.
+4. Data analysis.
+5. Data visualization using Tableau.
+6. Dashboard development.
+7. Documentation and presentation.
 
-## Key Metrics
+## Repository Structure
 
-- Employee Count: 1,470
-- Active Employees: 1,233
-- Attrition Count: 237
-- Attrition Rate: 16%
+- `Dataset/` – Dataset information and source documentation.
+- `Tableau/` – Tableau dashboard and screenshots.
+- `Documentation/` – Data dictionary and business rules.
 
-## Key Insights
+## Disclaimer
 
-- The overall attrition rate is 16%.
-- R&D department experiences the highest attrition.
-- Most employees are between 30–36 years old.
-- Life Sciences records the highest attrition among education fields.
-- Employees aged 25–34 contribute the largest proportion of attrition cases.
-
-## Business Value
-
-The dashboard enables HR departments to identify workforce trends, monitor employee turnover, and develop targeted retention strategies.
+This project is developed for portfolio and educational purposes. All findings and metrics are based on the dataset used in this project.
 
 ## Author
 
-Dewi Ayu Murtiningsih
+**Dewi**
